@@ -1,4 +1,4 @@
-# yokebarn.github.io
+# yokedbarn.github.io
 Goat page
 
 Find out more (you know you want to)
